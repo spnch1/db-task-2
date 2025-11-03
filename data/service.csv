@@ -1,0 +1,26 @@
+service_type,duration,description
+Men's Haircut,60,Classic men's haircut with scissors and clippers.
+Women's Haircut,90,Haircut and style for women.
+Child's Haircut,45,Simple haircut for children under 12.
+Hair Coloring,180,Full head hair coloring.
+Balayage,240,Advanced hair highlighting technique.
+Manicure,60,Classic manicure with polish.
+Gel Manicure,90,Manicure with long-lasting gel polish.
+Pedicure,75,Classic pedicure with foot massage.
+Gel Pedicure,100,Pedicure with long-lasting gel polish.
+Eyebrow Shaping,30,Eyebrow shaping and tinting.
+Eyelash Extensions,120,Classic full set of eyelash extensions.
+Facial,90,Deep cleansing and hydrating facial.
+Chemical Peel,60,Skin resurfacing chemical peel.
+Back Massage,60,Relaxing 60-minute back massage.
+Hot Stone Massage,90,Full body massage with hot stones.
+Waxing - Legs,45,Full leg waxing.
+Waxing - Eyebrows,15,Eyebrow waxing.
+Beard Trim,30,Beard shaping and trim.
+Formal Updo,75,Hair styling for a formal event.
+Makeup Application,60,Full-face makeup application for events.
+Spa Manicure,75,Manicure with exfoliation and mask.
+Spa Pedicure,90,Pedicure with exfoliation and mask.
+Men's Facial,60,Facial tailored for men's skin.
+Lamination,45,Eyebrow or eyelash lamination.
+Microblading,150,Semi-permanent eyebrow tattoo.

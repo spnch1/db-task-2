@@ -1,0 +1,32 @@
+salon_id,first_name,last_name,email,phone,role,rating,experience
+1,Hanna,Ivanova,h.ivanova@salon.com,380671112231,Stylist,4.8,5
+1,Mykhailo,Petrov,m.petrov@salon.com,380671112232,Manicurist,4.9,7
+1,Sofia,Dmytrenko,s.dmytrenko@salon.com,380671112233,Stylist,4.7,3
+2,Artem,Koval,a.koval@salon.com,380671112234,Manager,5.0,8
+2,Vasylyna,Solovey,v.solovey@salon.com,380671112235,Stylist,4.6,4
+3,Bohdan,Tymoshenko,b.tymoshenko@salon.com,380671112236,Barber,4.8,6
+3,Anastasiia,Popova,a.popova@salon.com,380671112237,Manicurist,4.9,2
+4,Denys,Levytskyi,d.levytskyi@salon.com,380671112238,Manager,4.9,5
+4,Yelyzaveta,Mazur,y.mazur@salon.com,380671112239,Stylist,4.7,9
+5,Pavlo,Kryvonis,p.kryvonis@salon.com,380671112240,Cosmetologist,4.8,10
+5,Daryna,Fedorenko,d.fedorenko@salon.com,380671112241,Stylist,4.5,1
+6,Nazar,Volkov,n.volkov@salon.com,380671112242,Manicurist,4.8,3
+6,Eva,Polishchuk,e.polishchuk@salon.com,380671112243,Cosmetologist,4.9,6
+7,Taras,Hnatyuk,t.hnatyuk@salon.com,380671112244,Barber,4.6,2
+7,Olha,Romanova,o.romanova@salon.com,380671112245,Stylist,4.7,5
+8,Rostyslav,Savchuk,r.savchuk@salon.com,380671112246,Stylist,4.8,8
+8,Marta,Lytvyn,m.lytvyn@salon.com,380671112247,Manicurist,4.9,4
+9,Zakhar,Shevchuk,z.shevchuk@salon.com,380671112248,Manager,5.0,12
+9,Maryna,Kulyk,m.kulyk@salon.com,380671112249,Stylist,4.6,3
+10,Kyrylo,Antonenko,k.antonenko@salon.com,380671112250,Barber,4.7,1
+10,Lina,Kostenko,l.kostenko@salon.com,380671112251,Stylist,4.9,15
+11,Ihor,Franko,i.franko@salon.com,380671112252,Barber,4.5,2
+12,Lesia,Ukrainka,l.ukrainka@salon.com,380671112253,Makeup Artist,4.8,7
+13,Hryhoriy,Skovoroda,h.skovoroda@salon.com,380671112254,Manager,4.9,11
+14,Taras,Shevchenko,t.shevchenko@salon.com,380671112255,Stylist,5.0,20
+15,Bohdan,Khmelnytskyi,b.khmelnytskyi@salon.com,380671112256,Barber,4.2,3
+16,Ivan,Mazepa,i.mazepa@salon.com,380671112257,Stylist,4.6,6
+17,Olha,Kobylianska,o.kobylianska@salon.com,380671112258,Manicurist,4.9,4
+18,Mykhailo,Hrushevskyi,m.hrushevskyi@salon.com,380671112259,Cosmetologist,4.7,8
+19,Solomiia,Krushelnytska,s.krushelnytska@salon.com,380671112260,Makeup Artist,4.9,10
+20,Viacheslav,Chornovil,v.chornovil@salon.com,380671112261,Manager,4.8,14
